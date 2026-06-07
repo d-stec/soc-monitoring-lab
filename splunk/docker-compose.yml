@@ -1,0 +1,34 @@
+services:
+  splunk:
+    image: splunk/splunk:latest
+    
+    container_name: splunk
+    hostname: splunk
+
+    restart: unless-stopped
+
+    ports:
+      - "8000:8000"
+      - "8088:8088"
+      - "8089:8089"
+
+    environment:
+      SPLUNK_START_ARGS: --accept-license
+      SPLUNK_GENERAL_TERMS: --accept-sgt-current-at-splunk-com
+      
+      SPLUNK_PASSWORD: LabAdmin2026!
+
+    volumes:
+      - splunk-data:/opt/splunk/var
+      - splunk-etc:/opt/splunk/etc
+
+    networks:
+      - soc-monitoring-lab-network
+      
+volumes:
+  splunk-data:
+  splunk-etc:
+
+networks:
+  soc-monitoring-lab-network:
+    external: true
