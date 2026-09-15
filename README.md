@@ -1,6 +1,6 @@
 ## Overview
 
-SOC Monitoring Lab is a security monitoring environment designed to demonstrate a complete log collection, processing, and detection pipeline using open-source technologies and Splunk Enterprise.
+SOC Monitoring Lab is a security monitoring environment designed to demonstrate a complete log collection, processing, and detection pipeline using open-source technologies as Splunk Enterprise.
 
 The project focuses on Linux authentication monitoring and detection of suspicious SSH activity, including brute-force attacks and failed login attempts.
 
